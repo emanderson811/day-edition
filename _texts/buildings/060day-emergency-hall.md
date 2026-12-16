@@ -2,7 +2,7 @@
 layout: building
 title: "Emergency Hall"
 alternative_name: 
-built: 1901
+built: "1901"
 addition:
 architect: "H.F. Liebbe"
 contractor: "H.W. Schleuter"
