@@ -1,6 +1,6 @@
 ---
 layout: building
-title: "Safford House"
+title: "Safford Cottage"
 alternative_name: "Hibbard House" 
 built: "1903"
 addition:
